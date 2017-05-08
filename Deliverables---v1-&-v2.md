@@ -19,6 +19,10 @@
 - Points of the map which give you mission Mission History and Contacts. 
 - Flag for access and security which are urgent alert. 
 - Landing homepage with different alert open and their specific notification number. 
+- Have and share a own private contacts list + possibility to share it with others
+- Country info based on CIA Factsbook
+- disaster news : Twitter feeds
+- Showing button on construction
 - more : cfr. on the .pdf MSF comments + update by Skype with Christina
 
 ## Operator one – initiator – Natasha
