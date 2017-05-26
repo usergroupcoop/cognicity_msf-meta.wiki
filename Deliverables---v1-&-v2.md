@@ -53,9 +53,10 @@
 - Search Mission History as table or cart
 - See the homepage notification button
 
-# After August - V2
+# After August - V2 - button on construction for the v1
  
-- Instant messaging though the platform to another staff member connected 
+- Instant messaging though the platform to another staff member connected - chatbot
 - Blast campaign/info out thought Twitter via the platform. 
 - Different access into the platform thanks the MSF email/password (active directory)
+- share link through email, WA, Facebook, Messenger, Viber, 
 
