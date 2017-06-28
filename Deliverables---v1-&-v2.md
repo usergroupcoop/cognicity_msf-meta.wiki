@@ -58,5 +58,7 @@
 - Instant messaging though the platform to another staff member connected - chatbot
 - Blast campaign/info out thought Twitter via the platform. 
 - Different access into the platform thanks the MSF email/password (active directory)
-- share link through email, WA, Facebook, Messenger, Viber, 
+- share link through email, WA, Facebook, Messenger, Viber,
+- send a report to event not created yet
+- record voice when submitting a report
 
